@@ -1,0 +1,39 @@
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+
+/*
+Include padding and borders in element sizes
+https://www.w3tutorials.net/blog/how-to-fit-the-webpage-exactly-the-screen-size-without-scrolling/
+*/
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font:
+		1rem "Lucida Grande",
+		"Arial",
+		sans-serif;
+}
+
+button {
+	display: block;
+	margin-block: 1rem;
+}
+
+#start-button {
+	position: relative;
+	bottom: 32px;
+	background-color: rgb(0 150 0 / 50%);
+	border: 1px solid rgb(255 255 255 / 70%);
+	box-shadow: 0px 0px 1px 2px rgb(0 0 0 / 20%);
+	font-size: 14px;
+	color: white;
+}
+
+#video {
+	display: none;
+}
