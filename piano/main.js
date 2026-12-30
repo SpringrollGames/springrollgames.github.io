@@ -141,7 +141,7 @@ function processFrame() {
 			const total = (keyWidth * keyHeight * 3);
 			average /= total;
 			ctx.strokeStyle = "black";
-			if (average > 50) {
+			if (average > 75) {
 				ctx.fillStyle = "red";
 				// Pressing down a key
 				if (!keyHeld[i]) {
